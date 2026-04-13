@@ -1,0 +1,8 @@
+Inf:
+  TrainFile: "./config/experiments/train_unconditional_retrained_mnist.yaml"
+  SampleFile: "./config/experiments/sample_unconditional_retrained_mnist.yaml"
+  ModelIteration: 100 ## number of iterations to train the model.
+  ModelIterationStart: 1 ## model number to be trained.
+  ModelCheckpoint: "model200000.pt"
+  DataDirBase: "./data_and_ckpts/unconditional_mnist/training"
+  LogDirBase: "./data_and_ckpts/unconditional_mnist" 

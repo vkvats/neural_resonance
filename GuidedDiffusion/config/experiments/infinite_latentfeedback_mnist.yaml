@@ -1,0 +1,11 @@
+Inf:
+  Train: False 
+  Sample: True
+  TrainFile: "./config/experiments/train_latentfeedback_mnist.yaml"
+  SampleFile: "./config/experiments/sample_latentfeedback_mnist.yaml"
+  ModelSampleStart: 1
+  ModelSampleEnd: 250
+  ModelTrain: 1 ## model number to be trained.
+  ModelCheckpoint: "model200000.pt" ## we provide pre-trained checkpoint: ./data_and_ckpts/latentfeedback_mnist
+  DataDirBase: "./data_and_ckpts/latentfeedback_mnist/training" ## path to MNIST to start training the first model
+  LogDirBase: "./data_and_ckpts/latentfeedback_mnist"  

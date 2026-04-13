@@ -1,0 +1,52 @@
+Defaults:
+  CudaDevices: [0,1,2,3]
+  ScheduleSampler: "uniform"
+  TrainSteps: 200000
+  LR: 0.0001
+  WeightDecay: 0.0
+  LRannealSteps: 0
+  BatchSize: 256
+  Microbatch: -1  # -1 disables microbatches
+  EMArate: 0.9999  # comma-separated list of EMA values
+  LogInterval: 10
+  SaveInterval: 100000
+  ResumeCheckpoint: ""
+  UseCheckpoint: False
+  UseFP16: False
+  FP16ScaleGrowth: 0.001
+Dataset:
+  Dataset: "mnist"
+  DataDir: "" #"/nfs/thundurus/data/md0/datasets/test"
+  LogDir: "" #"/nfs/thundurus/data/md0/vkvats/DiffusionProcess/checkpoints/test"
+  Shuffle: True
+  NumWorker: 1
+  DataMode: 'trainval'
+  NumClasses: None
+  RandomCrop: False
+  RandomFlip: False
+Unet:
+  ImgSize: 28
+  InputChannels: 1
+  NumChannels: 64
+  NumResBlocks: 2
+  NumHeads: 4
+  NumHeadsUpsample: -1
+  NumHeadChannels: -1
+  AttentionResolutions: [14,7]
+  ChannelMult: "" # A variable dependent on image size, selected inside create model
+  Dropout: 0.0
+  ClassCond: False
+  Guidance: False ## for using pre-trained model for class condition
+  GuidanceChannel: 12544 ## 256*7*7
+  UseScaleShiftNorm: True
+  ResblockUpdown: False
+  UseNewAttentionOrder: False
+Diffusion:
+  LearnSigma: False
+  DiffusionSteps: 1000
+  NoiseSchedule: "linear"
+  TimestepRespacing: ""
+  UseKL: False
+  PredictXstart: False
+  RescaleTimesteps: False
+  RescaleLearnedSigmas: False

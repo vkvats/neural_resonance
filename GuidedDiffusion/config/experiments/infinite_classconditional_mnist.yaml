@@ -1,0 +1,8 @@
+Inf: ## 
+  TrainFile: "./config/experiments/train_classconditional_mnist.yaml"
+  SampleFile: "./config/experiments/sample_classconditional_mnist.yaml"
+  ModelIteration: 100 
+  ModelIterationStart: 1 ## model number to be trained.
+  ModelCheckpoint: "model200000.pt"
+  DataDirBase: "./data_and_ckpts/classconditional_mnist/training"
+  LogDirBase: "./data_and_ckpts/classconditional_mnist"

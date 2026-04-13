@@ -1,0 +1,49 @@
+Defaults:
+  CudaDevices: [0]
+  ModelPath: "" #"/nfs/thundurus/data/md0/vkvats/DiffusionProcess/checkpoints/mnist17/model350000.pt"
+  NumSamples: 50000
+  BatchSize: 2000
+  UseCheckpoint: False
+  UseFP16: False
+  FP16ScaleGrowth: 0.001
+  UseDDIM: False
+  ClipDenoised: True
+  PerClassCount: 200 ## BatchSize/ #classes
+Dataset:
+  LogDir: "" #"/nfs/thundurus/data/md0/vkvats/DiffusionProcess/samples/mnist17"
+  NumWorker: 1
+  NumClasses: 10
+  Dataset: "mnist"
+  DataDir: "" #"/nfs/thundurus/data/md0/datasets/test"
+  Shuffle: False ## to make the sampling deterministic
+  DataMode: 'trainval'
+  RandomCrop: False
+  RandomFlip: False
+Unet:
+  ImgSize: 28
+  InputChannels: 1
+  NumChannels: 64
+  NumResBlocks: 2
+  NumHeads: 4
+  NumHeadsUpsample: -1
+  NumHeadChannels: -1
+  AttentionResolutions: [14,7]
+  ChannelMult: "" # A variable dependent on image size, selected inside create model
+  Dropout: 0.0
+  ClassCond: True
+  Guidance: False ## for using pre-trained model for class condition
+  FeatGuided: 
+    SamplingFrom: "/nfs/thundurus/data/md0/featureGuided/sampleDatasets2" 
+  GuidanceChannel: 12544 ## 256*7*7
+  UseScaleShiftNorm: True
+  ResblockUpdown: False
+  UseNewAttentionOrder: False
+Diffusion:
+  LearnSigma: False
+  DiffusionSteps: 1000
+  NoiseSchedule: "linear"
+  TimestepRespacing: ""
+  UseKL: False
+  PredictXstart: False
+  RescaleTimesteps: False
+  RescaleLearnedSigmas: False

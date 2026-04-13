@@ -1,0 +1,60 @@
+A new dataset of 50K colored images, compiled using 1000 classes of ImageNet dataset. 
+
+ImageNet hierarchy: https://observablehq.com/@mbostock/imagenet-hierarchy
+This hierarchy is taken from MobileNetV2 paper
+@inproceedings{sandler2018mobilenetv2,
+  title={Mobilenetv2: Inverted residuals and linear bottlenecks},
+  author={Sandler, Mark and Howard, Andrew and Zhu, Menglong and Zhmoginov, Andrey and Chen, Liang-Chieh},
+  booktitle={Proceedings of the IEEE conference on computer vision and pattern recognition},
+  pages={4510--4520},
+  year={2018}
+}
+
+Classes: 
+10k images per class. 
+
+class 0: Cat: 
+    Egyptian_cat: n02124075: 1300
+    Persian_cat: n02123394: 1300 
+    Siamese cat: n02123597: 1300
+    tabby: n02123045: 1300 
+    tiger_cat: n02123159: 1300 
+    cougar: n02125311: 1300
+    lion: n02129165: 1300 
+    tiger: n02129604: 1300
+class 1: terrier-Dog:
+    american_staffordshire_terrier: n02093428 : 1300
+    Airedale: n02096051: 1300
+    giant_schnauzer: n02097130:  1300
+    Lhasa: n02098413: 1300
+    border_terrier: n02093754: 1300 
+    boston_bull: n02096585: 1300 
+    cairn: n02096177: 1300
+    tibetan_terrier: n02097474: 1300 
+class 2: insects: 
+    dung beetle: n02172182: 1300 
+    rhinoceros beetle: n02174001: 1300 
+    ladybug: n02165456: 1300 
+    leaf beetle: n02169497: 1300 
+    monarch: n02279972: 1300 
+    admiral: n02276258: 1300 
+    cabbage butterfly: n02280649: 1300 
+    sulphur butterfly: n02281406: 1300  
+class 3: Monkey: 
+    capuchin: n02492035: 1300 
+    howler_monkey: n02492660: 1300
+    marmoset: n02490219: 1300 
+    spider monkey: n02493793: 1300 
+    squirrel_monkey: n02494079: 1300
+    titi: n02493509: 1300 
+    langur: n02488291: 1300 
+    patas: n02486261: 1300 
+class 4: wading-bird: 
+    americal coot: n02018207: 1300 
+    black stork: n02002724: 1300 
+    white stork: n02002556: 1300 
+    bustard: n02018795: 1300 
+    crane: n03126707: 1300 
+    flamingo: n02007558: 1300 
+    limpkin: n02013706: 1300 
+    spoonbill: n02006656: 1300
